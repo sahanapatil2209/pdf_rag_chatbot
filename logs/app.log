@@ -200,3 +200,39 @@
 2026-05-20 19:04:58 | INFO     | pdf_rag.rag | Retrieval started: query_chars=59
 2026-05-20 19:04:59 | INFO     | pdf_rag.rag | Retrieval complete: corpus_size=211 candidates=5 selected=5 min_score=0.22
 2026-05-20 19:05:05 | INFO     | pdf_rag.rag | Answer generated: citations=2
+2026-05-20 20:37:59 | INFO     | pdf_rag.app | PDF upload received: file=NASDAQ_AAPL_2023.pdf bytes=807316
+2026-05-20 20:37:59 | INFO     | pdf_rag.rag | PDF ingest started: file=NASDAQ_AAPL_2023.pdf collection=pdf_NASDAQ_AAPL_2023_068176ab66568209 size_bytes=807316
+2026-05-20 20:38:00 | INFO     | pdf_rag.chunking | Processing PDF: source_file=NASDAQ_AAPL_2023.pdf
+2026-05-20 20:38:06 | INFO     | pdf_rag.chunking | Pages extracted: source_file=NASDAQ_AAPL_2023.pdf pages_with_text=80
+2026-05-20 20:38:06 | INFO     | pdf_rag.chunking | Chunking complete: source_file=NASDAQ_AAPL_2023.pdf chunks=211 chunk_size=1800 overlap=300
+2026-05-20 20:38:06 | INFO     | pdf_rag.vector_store | Embedding and storing chunks: count=211 provider=openai
+2026-05-20 20:39:14 | INFO     | pdf_rag.app | PDF upload received: file=1706.03762v7.pdf bytes=2215244
+2026-05-20 20:39:14 | INFO     | pdf_rag.rag | PDF ingest started: file=1706.03762v7.pdf collection=pdf_1706_03762v7_bdfaa68d8984f0dc size_bytes=2215244
+2026-05-20 20:39:15 | INFO     | pdf_rag.chunking | Processing PDF: source_file=1706.03762v7.pdf
+2026-05-20 20:39:16 | INFO     | pdf_rag.chunking | Pages extracted: source_file=1706.03762v7.pdf pages_with_text=15
+2026-05-20 20:39:16 | INFO     | pdf_rag.chunking | Chunking complete: source_file=1706.03762v7.pdf chunks=31 chunk_size=1800 overlap=300
+2026-05-20 20:39:16 | INFO     | pdf_rag.vector_store | Embedding and storing chunks: count=31 provider=openai
+2026-05-20 20:40:21 | INFO     | pdf_rag.app | PDF upload received: file=1706.03762v7.pdf bytes=2215244
+2026-05-20 20:40:21 | INFO     | pdf_rag.rag | PDF ingest started: file=1706.03762v7.pdf collection=pdf_1706_03762v7_bdfaa68d8984f0dc size_bytes=2215244
+2026-05-20 20:40:21 | INFO     | pdf_rag.chunking | Processing PDF: source_file=1706.03762v7.pdf
+2026-05-20 20:40:24 | INFO     | pdf_rag.chunking | Pages extracted: source_file=1706.03762v7.pdf pages_with_text=15
+2026-05-20 20:40:24 | INFO     | pdf_rag.chunking | Chunking complete: source_file=1706.03762v7.pdf chunks=31 chunk_size=1800 overlap=300
+2026-05-20 20:40:24 | INFO     | pdf_rag.vector_store | Embedding and storing chunks: count=31 provider=openai
+2026-05-20 20:40:44 | INFO     | pdf_rag.app | PDF upload received: file=1706.03762v7.pdf bytes=2215244
+2026-05-20 20:40:44 | INFO     | pdf_rag.rag | PDF ingest started: file=1706.03762v7.pdf collection=pdf_1706_03762v7_bdfaa68d8984f0dc size_bytes=2215244
+2026-05-20 20:40:44 | INFO     | pdf_rag.chunking | Processing PDF: source_file=1706.03762v7.pdf
+2026-05-20 20:40:46 | INFO     | pdf_rag.chunking | Pages extracted: source_file=1706.03762v7.pdf pages_with_text=15
+2026-05-20 20:40:46 | INFO     | pdf_rag.chunking | Chunking complete: source_file=1706.03762v7.pdf chunks=31 chunk_size=1800 overlap=300
+2026-05-20 20:40:46 | INFO     | pdf_rag.vector_store | Embedding and storing chunks: count=31 provider=openai
+2026-05-20 20:41:30 | INFO     | pdf_rag.app | PDF upload received: file=NASDAQ_AAPL_2023.pdf bytes=807316
+2026-05-20 20:41:31 | INFO     | pdf_rag.rag | PDF ingest started: file=NASDAQ_AAPL_2023.pdf collection=pdf_NASDAQ_AAPL_2023_068176ab66568209 size_bytes=807316
+2026-05-20 20:41:31 | INFO     | pdf_rag.chunking | Processing PDF: source_file=NASDAQ_AAPL_2023.pdf
+2026-05-20 20:41:35 | INFO     | pdf_rag.chunking | Pages extracted: source_file=NASDAQ_AAPL_2023.pdf pages_with_text=80
+2026-05-20 20:41:35 | INFO     | pdf_rag.chunking | Chunking complete: source_file=NASDAQ_AAPL_2023.pdf chunks=211 chunk_size=1800 overlap=300
+2026-05-20 20:41:35 | INFO     | pdf_rag.vector_store | Embedding and storing chunks: count=211 provider=openai
+2026-05-20 20:50:01 | INFO     | pdf_rag.app | PDF upload received: file=pdf-test.pdf bytes=20597
+2026-05-20 20:50:01 | INFO     | pdf_rag.rag | PDF ingest started: file=pdf-test.pdf collection=pdf_pdf_test_f6edcd8a1b4f7cb8 size_bytes=20597
+2026-05-20 20:50:01 | INFO     | pdf_rag.chunking | Processing PDF: source_file=pdf-test.pdf
+2026-05-20 20:50:01 | INFO     | pdf_rag.chunking | Pages extracted: source_file=pdf-test.pdf pages_with_text=1
+2026-05-20 20:50:01 | INFO     | pdf_rag.chunking | Chunking complete: source_file=pdf-test.pdf chunks=1 chunk_size=1800 overlap=300
+2026-05-20 20:50:01 | INFO     | pdf_rag.vector_store | Embedding and storing chunks: count=1 provider=openai
